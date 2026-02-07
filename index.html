@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chat with Ritesh - AI Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="main-wrapper">
+        <!-- Sidebar / Profile Section -->
+        <aside class="profile-sidebar">
+            <div class="profile-header">
+                <div class="hero-avatar">
+                    <!-- Placeholder for user image if they add one -->
+                    <span>RN</span>
+                </div>
+                <h1>Ritesh Nahak</h1>
+                <p class="subtitle">Aspiring AI Engineer</p>
+            </div>
+
+            <div class="profile-details">
+                <div class="detail-item">
+                    <span class="icon">📧</span>
+                    <a href="mailto:nahakritesh797@gmail.com">nahakritesh797@gmail.com</a>
+                </div>
+                <div class="detail-item">
+                    <span class="icon">💼</span>
+                    <a href="https://www.linkedin.com/in/ritesh-nahak-678132343" target="_blank">LinkedIn Profile</a>
+                </div>
+                <div class="detail-item">
+                    <span class="icon">📍</span>
+                    <span>Odisha, India</span>
+                </div>
+            </div>
+
+            <div class="skills-mini">
+                <h3>Top Skills</h3>
+                <div class="tags">
+                    <span>Python</span>
+                    <span>C</span>
+                    <span>AI/ML</span>
+                    <span>DBMS</span>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Chat Interface Section -->
+        <main class="chat-container">
+            <div class="chat-header">
+                <h2>Ask me anything about my work!</h2>
+                <p>Powered by Groq AI &middot; Trained on my Resume</p>
+            </div>
+
+            <div class="chat-messages" id="chat-messages">
+                <!-- AI Welcome Message -->
+                <div class="message ai-message">
+                    <div class="message-content">
+                        Hi! I'm Ritesh's AI Assistant. You can ask me about his education, projects, skills, or
+                        experience. How can I help you today?
+                    </div>
+                </div>
+            </div>
+
+            <div class="chat-input-area">
+                <input type="text" id="user-input"
+                    placeholder="Type your question here... (e.g., 'Tell me about your projects')" autocomplete="off">
+                <button id="send-btn">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="22" y1="2" x2="11" y2="13"></line>
+                        <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                    </svg>
+                </button>
+            </div>
+        </main>
+    </div>
+
+    <!-- Script connection -->
+    <script src="script.js"></script>
+</body>
+
+</html>
